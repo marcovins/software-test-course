@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-9.2.0, pluggy-1.7.0 -- /home/marcos/Faculdade/teste_de_software/software-test-course/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/marcos/Faculdade/teste_de_software/software-test-course/shopping-exercise
+configfile: pytest.ini
+collecting ... collected 10 items
+
+shopping-exercise/tests/test_integration_checkout.py::test_fluxo_integrado_carrinho_produtos_e_pagamento PASSED [ 10%]
+shopping-exercise/tests/test_integration_checkout.py::test_pagamento_negado_preserva_carrinho PASSED [ 20%]
+shopping-exercise/tests/test_payment.py::test_calcula_desconto_ou_adicional[pix-90] PASSED [ 30%]
+shopping-exercise/tests/test_payment.py::test_calcula_desconto_ou_adicional[d\xe9bito-95] PASSED [ 40%]
+shopping-exercise/tests/test_payment.py::test_calcula_desconto_ou_adicional[cr\xe9dito-110] PASSED [ 50%]
+shopping-exercise/tests/test_payment.py::test_calcula_desconto_ou_adicional[boleto-105] PASSED [ 60%]
+shopping-exercise/tests/test_payment.py::test_pagamento_delega_autorizacao_para_api PASSED [ 70%]
+shopping-exercise/tests/test_payment.py::test_rejeita_forma_de_pagamento_invalida PASSED [ 80%]
+shopping-exercise/tests/test_product_repository.py::test_consulta_cadastro_e_atualizacao PASSED [ 90%]
+shopping-exercise/tests/test_product_repository.py::test_rejeita_produto_duplicado PASSED [100%]
+
+============================== 10 passed in 0.04s ==============================
